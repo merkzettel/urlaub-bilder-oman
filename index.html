@@ -979,45 +979,62 @@
     </div>
 
 
-<!-- Sektion: Bewegte Eindrücke -->
+<!-- Sektion: Bewegte Eindrücke mit nativer Player-Funktion -->
 <section class="story-section">
     <h2>Bewegte Eindrücke: Unterwasserwelt &amp; Roadtrip-Atmosphäre</h2>
-    <p style="margin-bottom: 30px;"></p>
-    <div class="routes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 30px;">
-        <!-- Video o1 -->
-        <div class="gallery-item">
-            <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000;">
-                <source src="o1.webm" type="video/webm">
-                Dein Browser unterstützt dieses Video-Format leider nicht.
-            </video>
-            <div class="caption">
-                <h3 style="margin: 15px 0 6px 0; font-size: 1.15em;">Leben im flachen Küstenwasser</h3>
-                <p style="font-size: 0.95em; color: #555; margin: 0 0 15px 0;">Kleine Fischschwärme tummeln sich im glasklaren, warmen Wasser am Golf von Oman.</p>
-                <span style="color: #888; font-size: 0.8em; font-family: sans-serif; display: block;">#oman #underwater #fish #sea #gulfofoman #عمان #تحت_الماء #أسماك</span>
+    <p style="margin-bottom: 30px;">Nutze die Player-Steuerung, um die Videos abzuspielen oder zu vergrößern.</p>
+
+    <!-- routes-grid wird im CSS automatisch auf Handys 1-spaltig und am PC 2-spaltig -->
+    <div class="routes-grid">
+        
+        <!-- Video 1: Kleine Fische -->
+        <div class="route-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+                <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+                    <source src="o1.webm" type="video/webm">
+                    Dein Browser unterstützt dieses Video-Format leider nicht.
+                </video>
+                <h3>Leben im flachen Küstenwasser</h3>
+                <p style="font-family: 'Georgia', serif; line-height: 1.8; font-size: 1.05em; color: #2c2825; margin: 10px 0 15px 0;">
+                    Kleine Fischschwärme tummeln sich im glasklaren, warmen Wasser am Golf von Oman.
+                </p>
+            </div>
+            <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px;">
+                <span style="color: #888; font-size: 0.8em; font-family: 'Helvetica Neue', sans-serif; display: block;">#oman #underwater #fish #sea #gulfofoman #عمان #تحت_الماء #أسماك</span>
             </div>
         </div>
-        <!-- Video o2 -->
-        <div class="gallery-item">
-            <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000;">
-                <source src="o2.webm" type="video/webm">
-                Dein Browser unterstützt dieses Video-Format leider nicht.
-            </video>
-            <div class="caption">
-                <h3 style="margin: 15px 0 6px 0; font-size: 1.15em;">Roadtrip durch das Sultanat (Teil 1)</h3>
-                <p style="font-size: 0.95em; color: #555; margin: 0 0 15px 0;">Blick aus dem fahrenden Mietwagen auf die gut ausgebauten Straßen.</p>
-                <span style="color: #888; font-size: 0.8em; font-family: sans-serif; display: block;">#oman #roadtrip #driving #muscat #travelvideo #عمان #رحلة_طريق #قيادة #مسقط</span>
+
+        <!-- Video 2: Erste Autofahrt -->
+        <div class="route-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+                <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+                    <source src="o2.webm" type="video/webm">
+                    Dein Browser unterstützt dieses Video-Format leider nicht.
+                </video>
+                <h3>Roadtrip durch das Sultanat (Teil 1)</h3>
+                <p style="font-family: 'Georgia', serif; line-height: 1.8; font-size: 1.05em; color: #2c2825; margin: 10px 0 15px 0;">
+                    Blick aus dem fahrenden Mietwagen auf die gut ausgebauten Straßen.
+                </p>
+            </div>
+            <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px;">
+                <span style="color: #888; font-size: 0.8em; font-family: 'Helvetica Neue', sans-serif; display: block;">#oman #roadtrip #driving #muscat #travelvideo #عمان #رحلة_طريق #قيادة #مسقط</span>
             </div>
         </div>
-        <!-- Video o3 -->
-        <div class="gallery-item">
-            <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000;">
-                <source src="o3.webm" type="video/webm">
-                Dein Browser unterstützt dieses Video-Format leider nicht.
-            </video>
-            <div class="caption">
-                <h3 style="margin: 15px 0 6px 0; font-size: 1.15em;">Fahrt in die Bergwelt (Teil 2)</h3>
-                <p style="font-size: 0.95em; color: #555; margin: 0 0 15px 0;">Die Pisten schlängeln sich tiefer in das gewaltige Hadschar-Gebirge.</p>
-                <span style="color: #888; font-size: 0.8em; font-family: sans-serif; display: block;">#oman #mountains #hajar #offroad #adventure #عمان #جبال #الحجر #مغامرة #سفر</span>
+
+        <!-- Video 3: Zweite Autofahrt -->
+        <div class="route-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+                <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 6px; display: block; background: #000; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+                    <source src="o3.webm" type="video/webm">
+                    Dein Browser unterstützt dieses Video-Format leider nicht.
+                </video>
+                <h3>Fahrt in die Bergwelt (Teil 2)</h3>
+                <p style="font-family: 'Georgia', serif; line-height: 1.8; font-size: 1.05em; color: #2c2825; margin: 10px 0 15px 0;">
+                    Die Pisten schlängeln sich tiefer in das gewaltige Hadschar-Gebirge.
+                </p>
+            </div>
+            <div style="text-align: center; border-top: 1px solid #eee; padding-top: 10px;">
+                <span style="color: #888; font-size: 0.8em; font-family: 'Helvetica Neue', sans-serif; display: block;">#oman #mountains #hajar #offroad #adventure #عمان #جبال #الحجر #مغامرة #سفر</span>
             </div>
         </div>
 
